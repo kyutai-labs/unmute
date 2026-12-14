@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:0.6.17-debian AS build
+FROM ghcr.io/astral-sh/uv:0.13-debian AS build
 WORKDIR /app
 
 ENV UV_COMPILE_BYTECODE=1 UV_LOCKED=1

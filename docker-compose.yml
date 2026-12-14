@@ -1,7 +1,7 @@
 # See NOTE comments for places to modify.
 services:
   traefik:
-    image: traefik:v3.3.1
+    image: traefik:v3.6
     command:
       # Swarm provider configuration
       - "--providers.docker=true"
