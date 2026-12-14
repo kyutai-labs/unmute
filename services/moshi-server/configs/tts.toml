@@ -13,10 +13,11 @@ text_bos_token = 1
 
 [modules.tts_py.py]
 log_folder = "/tmp/unmute_logs"
-# We could use replace **/*.safetensors with unmute-prod-website/*.safetensors
-# to only get the voices used in Unmute, but we are using the TTS for the demo
-# on the project page too and for that we want to load the other voices as well
-voice_folder = "hf-snapshot://kyutai/tts-voices/**/*.safetensors"
+# Only fetch the voices used by Unmute (see voices.yaml). Downloading the whole
+# kyutai/tts-voices repo (500+ files) without a Hugging Face token hits the
+# anonymous rate limit (HTTP 429) on a fresh install. tts-prod.toml still loads
+# every voice for the project page demo.
+voice_folder = "hf-snapshot://kyutai/tts-voices/unmute-prod-website/**/*.safetensors"
 default_voice = "unmute-prod-website/default_voice.wav"
 cfg_coef = 2.0
 cfg_is_no_text = true
