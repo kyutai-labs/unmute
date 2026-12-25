@@ -30,7 +30,7 @@ graph LR
 ## Setup
 
 > [!NOTE]
-> If something isn't working for you, don't hesistate to open an issue. We'll do our best to help you figure out what's wrong.
+> If something isn't working for you, don't hesitate to open an issue. We'll do our best to help you figure out what's wrong.
 
 Requirements:
 - Hardware: a GPU with CUDA support and at least 16 GB VRAM. Architecture must be x86_64, no aarch64 support is planned.
