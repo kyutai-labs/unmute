@@ -188,7 +188,7 @@ def download_sound(source: FreesoundVoiceSource | str):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument(
-        "input_file", type=Path, help="YAML file describing what do download"
+        "input_file", type=Path, help="YAML file describing what to download"
     )
     args = parser.parse_args()
     input_file = args.input_file

@@ -27,7 +27,7 @@ class Quest[T]:
         - a run step, using T.
         - a close step, cleaning up T.
     It can be "removed", e.g. cancelled or closed.
-    To be used as a context manager to have some garantees on when
+    To be used as a context manager to have some guarantees on when
     the close step is run. Should be used along a `QuestManager` for best results.
     """
 
@@ -85,7 +85,7 @@ class Quest[T]:
         assert self.task is not None
         try:
             if self.close is not None:
-                # We explicitely wait on the init being successful to avoid weird mixed-status.
+                # We explicitly wait on the init being successful to avoid weird mixed-status.
                 logger.debug("Quest %s closing...", self.name)
                 try:
                     if self._data.done() and self._data.exception() is None:
